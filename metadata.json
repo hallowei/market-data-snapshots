@@ -18,27 +18,6 @@
           "multiple_sources_in_one_series"
         ]
       },
-      "enrichment_quality": {
-        "available_fields": [
-          "funding_rate",
-          "futures_basis",
-          "open_interest"
-        ],
-        "missing_fields": [
-          "etf_net_flow",
-          "liquidation_volume",
-          "stablecoin_supply_change",
-          "exchange_netflow"
-        ],
-        "reasons": {
-          "etf_net_flow": "requires_specialist_data_feed_not_available_in_p0",
-          "exchange_netflow": "requires_exchange_or_onchain_api_not_available_in_p0",
-          "liquidation_volume": "requires_exchange_or_onchain_api_not_available_in_p0",
-          "stablecoin_supply_change": "requires_exchange_or_onchain_api_not_available_in_p0"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "partial"
-      },
       "source_as_of": "2026-11-28"
     },
     "csi300": {
@@ -59,33 +38,6 @@
           "multiple_sources_in_one_series"
         ]
       },
-      "enrichment_quality": {
-        "available_fields": [],
-        "missing_fields": [
-          "advancing_count",
-          "declining_count",
-          "total_turnover",
-          "limit_up_count",
-          "limit_down_count",
-          "margin_balance_change",
-          "if_basis",
-          "etf_share_change",
-          "dividend_vs_growth"
-        ],
-        "reasons": {
-          "advancing_count": "PROVIDER_UNAVAILABLE:all_a_share_daily",
-          "declining_count": "PROVIDER_UNAVAILABLE:all_a_share_daily",
-          "dividend_vs_growth": "requires_specialist_data_feed_not_available_in_p0",
-          "etf_share_change": "PROVIDER_UNAVAILABLE:fund_share",
-          "if_basis": "PROVIDER_UNAVAILABLE:fut_daily",
-          "limit_down_count": "PROVIDER_UNAVAILABLE:limit_down",
-          "limit_up_count": "PROVIDER_UNAVAILABLE:limit_up",
-          "margin_balance_change": "PROVIDER_UNAVAILABLE:margin",
-          "total_turnover": "PROVIDER_UNAVAILABLE:all_a_share_daily"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "unavailable"
-      },
       "source_as_of": "2026-11-27"
     },
     "gold": {
@@ -103,21 +55,6 @@
         "stale": false,
         "status": "partial",
         "warnings": []
-      },
-      "enrichment_quality": {
-        "available_fields": [
-          "real_yield"
-        ],
-        "missing_fields": [
-          "gold_etf_flow",
-          "central_bank_purchase_proxy"
-        ],
-        "reasons": {
-          "central_bank_purchase_proxy": "requires_official_statistics_feed_not_available_in_p0",
-          "gold_etf_flow": "requires_specialist_data_feed_not_available_in_p0"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "partial"
       },
       "source_as_of": "2026-11-27"
     },
@@ -137,19 +74,6 @@
           "multiple_sources_in_one_series"
         ]
       },
-      "enrichment_quality": {
-        "available_fields": [],
-        "missing_fields": [
-          "foreign_net_flow",
-          "sox_confirmation"
-        ],
-        "reasons": {
-          "foreign_net_flow": "requires_official_statistics_feed_not_available_in_p0",
-          "sox_confirmation": "requires_specialist_data_feed_not_available_in_p0"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "unavailable"
-      },
       "source_as_of": "2026-11-27"
     },
     "nasdaq100": {
@@ -165,23 +89,6 @@
         "stale": false,
         "status": "complete",
         "warnings": []
-      },
-      "enrichment_quality": {
-        "available_fields": [
-          "us_real_yield"
-        ],
-        "missing_fields": [
-          "advance_decline_line",
-          "pct_above_ma200_point_in_time",
-          "new_highs_new_lows"
-        ],
-        "reasons": {
-          "advance_decline_line": "not_provided",
-          "new_highs_new_lows": "not_provided",
-          "pct_above_ma200_point_in_time": "not_provided"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "partial"
       },
       "source_as_of": "2026-11-27"
     },
@@ -201,19 +108,6 @@
           "multiple_sources_in_one_series"
         ]
       },
-      "enrichment_quality": {
-        "available_fields": [],
-        "missing_fields": [
-          "foreign_net_flow",
-          "sox_confirmation"
-        ],
-        "reasons": {
-          "foreign_net_flow": "requires_official_statistics_feed_not_available_in_p0",
-          "sox_confirmation": "requires_specialist_data_feed_not_available_in_p0"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "unavailable"
-      },
       "source_as_of": "2026-11-27"
     },
     "sp500": {
@@ -229,23 +123,6 @@
         "stale": false,
         "status": "complete",
         "warnings": []
-      },
-      "enrichment_quality": {
-        "available_fields": [
-          "us_real_yield"
-        ],
-        "missing_fields": [
-          "advance_decline_line",
-          "pct_above_ma200_point_in_time",
-          "new_highs_new_lows"
-        ],
-        "reasons": {
-          "advance_decline_line": "not_provided",
-          "new_highs_new_lows": "not_provided",
-          "pct_above_ma200_point_in_time": "not_provided"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "partial"
       },
       "source_as_of": "2026-11-27"
     },
@@ -268,171 +145,82 @@
           "extreme_daily_moves_flagged_for_review:3"
         ]
       },
-      "enrichment_quality": {
-        "available_fields": [
-          "crude_inventory",
-          "product_inventory",
-          "crack_spread"
-        ],
-        "missing_fields": [
-          "second_month_price",
-          "calendar_spread",
-          "contango_backwardation"
-        ],
-        "reasons": {
-          "calendar_spread": "requires_specialist_data_feed_not_available_in_p0",
-          "contango_backwardation": "requires_specialist_data_feed_not_available_in_p0",
-          "second_month_price": "requires_specialist_data_feed_not_available_in_p0"
-        },
-        "scope": "asset_specific_enrichment",
-        "status": "partial"
-      },
       "source_as_of": "2026-11-27"
     }
   },
   "calculation_version": "1.1.9",
-  "data_quality": {
-    "is_proxy": true,
-    "missed_sessions": 0,
-    "missing_fields": [
-      "front_month_continuous_not_spot: roll dates introduce small artificial gaps; USO is NOT used for WTI history because its roll decay and expense ratio make long-horizon USO returns diverge sharply from WTI",
-      "gold_futures_used_as_xauusd_proxy: no key-free XAU/USD spot feed is available in P0; futures track spot closely but are not identical"
-    ],
-    "scope": "core_market_series",
-    "stale": false,
-    "status": "partial",
-    "warnings": [
-      "extreme_daily_moves_flagged_for_review:1",
-      "extreme_daily_moves_flagged_for_review:3",
-      "multiple_sources_in_one_series",
-      "non_positive_close:1",
-      "tushare_primary_unavailable_public_fallback",
-      "volume_scale_shift_ratio:2.29e+04"
-    ]
-  },
-  "disclaimer": "Market and strategy-state data only. No order placement, account access, position sizing, or execution instruction is provided.",
-  "enrichment_quality": {
-    "complete_assets": [],
-    "missing_fields": [
-      "btc.etf_net_flow",
-      "btc.exchange_netflow",
-      "btc.liquidation_volume",
-      "btc.stablecoin_supply_change",
-      "csi300.advancing_count",
-      "csi300.declining_count",
-      "csi300.dividend_vs_growth",
-      "csi300.etf_share_change",
-      "csi300.if_basis",
-      "csi300.limit_down_count",
-      "csi300.limit_up_count",
-      "csi300.margin_balance_change",
-      "csi300.total_turnover",
-      "gold.central_bank_purchase_proxy",
-      "gold.gold_etf_flow",
-      "kospi.foreign_net_flow",
-      "kospi.sox_confirmation",
-      "nasdaq100.advance_decline_line",
-      "nasdaq100.new_highs_new_lows",
-      "nasdaq100.pct_above_ma200_point_in_time",
-      "nikkei225.foreign_net_flow",
-      "nikkei225.sox_confirmation",
-      "sp500.advance_decline_line",
-      "sp500.new_highs_new_lows",
-      "sp500.pct_above_ma200_point_in_time",
-      "wti.calendar_spread",
-      "wti.contango_backwardation",
-      "wti.second_month_price"
-    ],
-    "partial_assets": [
-      "btc",
-      "gold",
-      "nasdaq100",
-      "sp500",
-      "wti"
-    ],
-    "scope": "asset_specific_enrichment",
-    "status": "partial",
-    "unavailable_assets": [
-      "csi300",
-      "kospi",
-      "nikkei225"
-    ]
-  },
   "files": {
     "analogs/btc.json": {
-      "bytes": 4264,
-      "sha256": "b02afe4b999bea9ead5e91c1cdd9e1b3ed850790b455029cd548b648745d74b4"
+      "bytes": 4195,
+      "sha256": "238dc2cd3cfeb51e80471ac06578987bd40607e2a0855f9a1f405bf4c5bec180"
     },
     "analogs/csi300.json": {
-      "bytes": 4651,
-      "sha256": "635f53566d51f1cd9a0f7894e85e9b30f68b5aee4c14dc7ed2d3baed4c7c3d8c"
+      "bytes": 4582,
+      "sha256": "e525633f6d3081761d7ad736a617b2a61b1e1d1c4e82aa88860f739841cd90d9"
     },
     "analogs/gold.json": {
-      "bytes": 4088,
-      "sha256": "4c28b9268860b81497851095c5885e71ed8db77950893d9ab41d040d449c0674"
+      "bytes": 4019,
+      "sha256": "9fbc8b4dd439cfa2752992f3364f6eb3c9dec05eaec7d361116c1d4e1fabd83e"
     },
     "analogs/kospi.json": {
-      "bytes": 3948,
-      "sha256": "b87186785d95b70b3ff1326ebffff552a746c3ddf1d6ac6f2619c9cd6d496eb7"
+      "bytes": 3879,
+      "sha256": "99c975b0f74bef57c9ce4d2e986c00d3936f63d3fd24f4b3a14fef27486b174e"
     },
     "analogs/nasdaq100.json": {
-      "bytes": 3934,
-      "sha256": "a71ecf62b515f99032c64f48a42a343a7ee343c270e4b3453cb4bebc39c1f3c0"
+      "bytes": 3865,
+      "sha256": "551a3fa85c5329871291f7a1c0cb36208434de52ed613ff320c3e3d478cf1fc6"
     },
     "analogs/nikkei225.json": {
-      "bytes": 3959,
-      "sha256": "92c2189948dd9609d7150500e3ff73919502d01ec27df3ec2fab465687390f93"
+      "bytes": 3890,
+      "sha256": "fa7382bad6b48747d0657523bc2fe6e82290906b4409cb83b806ec1b4f72b6d1"
     },
     "analogs/sp500.json": {
-      "bytes": 3931,
-      "sha256": "6be704c7b9eeb14c6386f56e1c46cc8e2c37c426301658c2ce8904b11bb983c4"
+      "bytes": 3862,
+      "sha256": "2903aba16371f80aae875701060f4471f49a5c61338afc4e7aa1cfc221a5c278"
     },
     "analogs/wti.json": {
-      "bytes": 4367,
-      "sha256": "87fb6fa63a2b017ab949b8f78ab0b7fa7e75cd5f347df31d6f5e32edb6c0c237"
+      "bytes": 4298,
+      "sha256": "1a047d6a7f8667774f3ddd90dd92dd8d6fde8cf65dc4fe9162b071c3516569a9"
     },
     "latest/all-assets.json": {
-      "bytes": 13828,
-      "sha256": "224995418298406dbe311b0d6f0de9cb2f045b2bcf7ce4bd2ef13610a1e2002e"
+      "bytes": 13705,
+      "sha256": "2cd4466895615e3682dfbbc5dfe1db64a20a383dd85b5b64c625de52fe9ce7d2"
     },
     "latest/btc.json": {
-      "bytes": 21234,
-      "sha256": "654f5263d453d0c7995b487a841faf85e38dbdec8dde937a5dd6d3c6b14c8f18"
+      "bytes": 21165,
+      "sha256": "3a27f8104f9a8e373c6564b2b0d6b131366041050a82113e484fa7ecc9d80466"
     },
     "latest/csi300.json": {
-      "bytes": 22723,
-      "sha256": "a77bd17aacef071a6bc5fea8c2157925d0b2cbcf4341daccccde93e5dea1c4d2"
+      "bytes": 22654,
+      "sha256": "8e6cd1795749200256ddd7ffab3deaebe572e3738ff368b79a611e3dc86d8db8"
     },
     "latest/gold.json": {
-      "bytes": 20239,
-      "sha256": "5413d96d7ee9a4cabe0702258b084d0dac9c57bbcfae1c3e74695ae3dcf448de"
+      "bytes": 20170,
+      "sha256": "95933802e0ce7d916bcd1d97fecb5eef2e0663fad3136ee659d8b48ad87aa027"
     },
     "latest/kospi.json": {
-      "bytes": 19510,
-      "sha256": "89fdf94fc9d8d09cc5b04b892b31d7b3953cc215521cfff90cf8fb24ba5f5bf9"
+      "bytes": 19441,
+      "sha256": "3b1fbc16d7e832d3170625651bf7a2cb4cba92eaaa5a597217c1eb1b3bfc1d30"
     },
     "latest/nasdaq100.json": {
-      "bytes": 20076,
-      "sha256": "32a52ebc47a70bca5b451493e267b7e0928cd74714f627bb8c2987afcf6e22ce"
+      "bytes": 20007,
+      "sha256": "8b7b4ab7f55c5ded52908b45012a6d268c9333804f27b6feca132f5d29a19ce5"
     },
     "latest/nikkei225.json": {
-      "bytes": 19514,
-      "sha256": "1ca00ae54f476a9786f7989eecc659e364c09134adfe4f35a9b5e77c0c22d6ec"
+      "bytes": 19445,
+      "sha256": "94391c1a92b4bc5725f6fe51fff73884827aff861d859ccd1be7f37bc1126d31"
     },
     "latest/sp500.json": {
-      "bytes": 19972,
-      "sha256": "bb8709303a99194fa85b0ecf3b64ab53ea6c651a4113c9f07a3b4bbfe8daaf56"
+      "bytes": 19903,
+      "sha256": "14f621e118eb12e85845e0261e9bdb4fdcd0f7fd2b3a15c034dc0114ae7ab3aa"
     },
     "latest/wti.json": {
-      "bytes": 22842,
-      "sha256": "3bdcc25efee639de34dbbd93973d306d261a556bda1e262e4c1549af645be767"
+      "bytes": 22773,
+      "sha256": "d729bba6adca696285fc04e711b332cc9fdd5a2bb7cdfce274ebf1b298fc03c1"
     }
   },
-  "generated_at": "2026-11-29T08:48:46.821557+08:00",
-  "mirror_generated_at": "2026-11-29T08:53:04.517126+08:00",
+  "generated_at": "2026-11-29T15:21:28.681997+08:00",
   "schema_version": "1.0",
-  "source_api": "https://market-data.expensesnap.online",
-  "source_as_of": "2026-11-28",
-  "source_generated_at": "2026-11-29T08:48:46.821557+08:00",
-  "source_snapshot_id": "gsc-20261129T004858766353Z-v1.1.9"
+  "source_api": "market-data.expensesnap.online",
+  "source_as_of": "2026-11-28"
 }
