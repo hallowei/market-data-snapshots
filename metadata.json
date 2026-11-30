@@ -4,7 +4,7 @@
     "btc": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:22.127666+00:00",
+        "fetched_at": "2026-11-30T00:48:18.645718+00:00",
         "is_proxy": false,
         "missed_sessions": 0,
         "missing_fields": [],
@@ -18,12 +18,33 @@
           "multiple_sources_in_one_series"
         ]
       },
-      "source_as_of": "2026-11-28"
+      "enrichment_quality": {
+        "available_fields": [
+          "funding_rate",
+          "futures_basis",
+          "open_interest"
+        ],
+        "missing_fields": [
+          "etf_net_flow",
+          "liquidation_volume",
+          "stablecoin_supply_change",
+          "exchange_netflow"
+        ],
+        "reasons": {
+          "etf_net_flow": "requires_specialist_data_feed_not_available_in_p0",
+          "exchange_netflow": "requires_exchange_or_onchain_api_not_available_in_p0",
+          "liquidation_volume": "requires_exchange_or_onchain_api_not_available_in_p0",
+          "stablecoin_supply_change": "requires_exchange_or_onchain_api_not_available_in_p0"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "partial"
+      },
+      "source_as_of": "2026-11-29"
     },
     "csi300": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:35.541233+00:00",
+        "fetched_at": "2026-11-30T00:48:32.312216+00:00",
         "is_proxy": false,
         "missed_sessions": 0,
         "missing_fields": [],
@@ -38,12 +59,39 @@
           "multiple_sources_in_one_series"
         ]
       },
+      "enrichment_quality": {
+        "available_fields": [],
+        "missing_fields": [
+          "advancing_count",
+          "declining_count",
+          "total_turnover",
+          "limit_up_count",
+          "limit_down_count",
+          "margin_balance_change",
+          "if_basis",
+          "etf_share_change",
+          "dividend_vs_growth"
+        ],
+        "reasons": {
+          "advancing_count": "PROVIDER_UNAVAILABLE:all_a_share_daily",
+          "declining_count": "PROVIDER_UNAVAILABLE:all_a_share_daily",
+          "dividend_vs_growth": "requires_specialist_data_feed_not_available_in_p0",
+          "etf_share_change": "PROVIDER_UNAVAILABLE:fund_share",
+          "if_basis": "PROVIDER_UNAVAILABLE:fut_daily",
+          "limit_down_count": "PROVIDER_UNAVAILABLE:limit_down",
+          "limit_up_count": "PROVIDER_UNAVAILABLE:limit_up",
+          "margin_balance_change": "PROVIDER_UNAVAILABLE:margin",
+          "total_turnover": "PROVIDER_UNAVAILABLE:all_a_share_daily"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "unavailable"
+      },
       "source_as_of": "2026-11-27"
     },
     "gold": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:41.363979+00:00",
+        "fetched_at": "2026-11-30T00:48:39.509777+00:00",
         "is_proxy": true,
         "missed_sessions": 0,
         "missing_fields": [
@@ -56,12 +104,27 @@
         "status": "partial",
         "warnings": []
       },
+      "enrichment_quality": {
+        "available_fields": [
+          "real_yield"
+        ],
+        "missing_fields": [
+          "gold_etf_flow",
+          "central_bank_purchase_proxy"
+        ],
+        "reasons": {
+          "central_bank_purchase_proxy": "requires_official_statistics_feed_not_available_in_p0",
+          "gold_etf_flow": "requires_specialist_data_feed_not_available_in_p0"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "partial"
+      },
       "source_as_of": "2026-11-27"
     },
     "kospi": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:30.292838+00:00",
+        "fetched_at": "2026-11-30T00:48:26.636610+00:00",
         "is_proxy": false,
         "missed_sessions": 0,
         "missing_fields": [],
@@ -74,12 +137,25 @@
           "multiple_sources_in_one_series"
         ]
       },
+      "enrichment_quality": {
+        "available_fields": [],
+        "missing_fields": [
+          "foreign_net_flow",
+          "sox_confirmation"
+        ],
+        "reasons": {
+          "foreign_net_flow": "requires_official_statistics_feed_not_available_in_p0",
+          "sox_confirmation": "requires_specialist_data_feed_not_available_in_p0"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "unavailable"
+      },
       "source_as_of": "2026-11-27"
     },
     "nasdaq100": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:02.080559+00:00",
+        "fetched_at": "2026-11-30T00:48:02.428554+00:00",
         "is_proxy": false,
         "missed_sessions": 0,
         "missing_fields": [],
@@ -90,12 +166,29 @@
         "status": "complete",
         "warnings": []
       },
+      "enrichment_quality": {
+        "available_fields": [
+          "us_real_yield"
+        ],
+        "missing_fields": [
+          "advance_decline_line",
+          "pct_above_ma200_point_in_time",
+          "new_highs_new_lows"
+        ],
+        "reasons": {
+          "advance_decline_line": "not_provided",
+          "new_highs_new_lows": "not_provided",
+          "pct_above_ma200_point_in_time": "not_provided"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "partial"
+      },
       "source_as_of": "2026-11-27"
     },
     "nikkei225": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:25.557894+00:00",
+        "fetched_at": "2026-11-30T00:48:21.815832+00:00",
         "is_proxy": false,
         "missed_sessions": 0,
         "missing_fields": [],
@@ -108,12 +201,25 @@
           "multiple_sources_in_one_series"
         ]
       },
+      "enrichment_quality": {
+        "available_fields": [],
+        "missing_fields": [
+          "foreign_net_flow",
+          "sox_confirmation"
+        ],
+        "reasons": {
+          "foreign_net_flow": "requires_official_statistics_feed_not_available_in_p0",
+          "sox_confirmation": "requires_specialist_data_feed_not_available_in_p0"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "unavailable"
+      },
       "source_as_of": "2026-11-27"
     },
     "sp500": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:10.276610+00:00",
+        "fetched_at": "2026-11-30T00:48:11.697932+00:00",
         "is_proxy": false,
         "missed_sessions": 0,
         "missing_fields": [],
@@ -124,12 +230,29 @@
         "status": "complete",
         "warnings": []
       },
+      "enrichment_quality": {
+        "available_fields": [
+          "us_real_yield"
+        ],
+        "missing_fields": [
+          "advance_decline_line",
+          "pct_above_ma200_point_in_time",
+          "new_highs_new_lows"
+        ],
+        "reasons": {
+          "advance_decline_line": "not_provided",
+          "new_highs_new_lows": "not_provided",
+          "pct_above_ma200_point_in_time": "not_provided"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "partial"
+      },
       "source_as_of": "2026-11-27"
     },
     "wti": {
       "calculation_version": "1.1.9",
       "data_quality": {
-        "fetched_at": "2026-11-29T00:48:38.243324+00:00",
+        "fetched_at": "2026-11-30T00:48:35.450922+00:00",
         "is_proxy": true,
         "missed_sessions": 0,
         "missing_fields": [
@@ -145,82 +268,171 @@
           "extreme_daily_moves_flagged_for_review:3"
         ]
       },
+      "enrichment_quality": {
+        "available_fields": [
+          "crude_inventory",
+          "product_inventory",
+          "crack_spread"
+        ],
+        "missing_fields": [
+          "second_month_price",
+          "calendar_spread",
+          "contango_backwardation"
+        ],
+        "reasons": {
+          "calendar_spread": "requires_specialist_data_feed_not_available_in_p0",
+          "contango_backwardation": "requires_specialist_data_feed_not_available_in_p0",
+          "second_month_price": "requires_specialist_data_feed_not_available_in_p0"
+        },
+        "scope": "asset_specific_enrichment",
+        "status": "partial"
+      },
       "source_as_of": "2026-11-27"
     }
   },
   "calculation_version": "1.1.9",
+  "data_quality": {
+    "is_proxy": true,
+    "missed_sessions": 0,
+    "missing_fields": [
+      "front_month_continuous_not_spot: roll dates introduce small artificial gaps; USO is NOT used for WTI history because its roll decay and expense ratio make long-horizon USO returns diverge sharply from WTI",
+      "gold_futures_used_as_xauusd_proxy: no key-free XAU/USD spot feed is available in P0; futures track spot closely but are not identical"
+    ],
+    "scope": "core_market_series",
+    "stale": false,
+    "status": "partial",
+    "warnings": [
+      "extreme_daily_moves_flagged_for_review:1",
+      "extreme_daily_moves_flagged_for_review:3",
+      "multiple_sources_in_one_series",
+      "non_positive_close:1",
+      "tushare_primary_unavailable_public_fallback",
+      "volume_scale_shift_ratio:2.29e+04"
+    ]
+  },
+  "disclaimer": "Market and strategy-state data only. No order placement, account access, position sizing, or execution instruction is provided.",
+  "enrichment_quality": {
+    "complete_assets": [],
+    "missing_fields": [
+      "btc.etf_net_flow",
+      "btc.exchange_netflow",
+      "btc.liquidation_volume",
+      "btc.stablecoin_supply_change",
+      "csi300.advancing_count",
+      "csi300.declining_count",
+      "csi300.dividend_vs_growth",
+      "csi300.etf_share_change",
+      "csi300.if_basis",
+      "csi300.limit_down_count",
+      "csi300.limit_up_count",
+      "csi300.margin_balance_change",
+      "csi300.total_turnover",
+      "gold.central_bank_purchase_proxy",
+      "gold.gold_etf_flow",
+      "kospi.foreign_net_flow",
+      "kospi.sox_confirmation",
+      "nasdaq100.advance_decline_line",
+      "nasdaq100.new_highs_new_lows",
+      "nasdaq100.pct_above_ma200_point_in_time",
+      "nikkei225.foreign_net_flow",
+      "nikkei225.sox_confirmation",
+      "sp500.advance_decline_line",
+      "sp500.new_highs_new_lows",
+      "sp500.pct_above_ma200_point_in_time",
+      "wti.calendar_spread",
+      "wti.contango_backwardation",
+      "wti.second_month_price"
+    ],
+    "partial_assets": [
+      "btc",
+      "gold",
+      "nasdaq100",
+      "sp500",
+      "wti"
+    ],
+    "scope": "asset_specific_enrichment",
+    "status": "partial",
+    "unavailable_assets": [
+      "csi300",
+      "kospi",
+      "nikkei225"
+    ]
+  },
   "files": {
     "analogs/btc.json": {
-      "bytes": 4195,
-      "sha256": "238dc2cd3cfeb51e80471ac06578987bd40607e2a0855f9a1f405bf4c5bec180"
+      "bytes": 4261,
+      "sha256": "1e2f9b4a51d22e571d1e758aa005b9e6403d2207e17274e3f7463f35ea981cc6"
     },
     "analogs/csi300.json": {
-      "bytes": 4582,
-      "sha256": "e525633f6d3081761d7ad736a617b2a61b1e1d1c4e82aa88860f739841cd90d9"
+      "bytes": 4651,
+      "sha256": "934baed651f0d3ca9e2409159da8c66898db1f70f05f37a44e212407f1d707a6"
     },
     "analogs/gold.json": {
-      "bytes": 4019,
-      "sha256": "9fbc8b4dd439cfa2752992f3364f6eb3c9dec05eaec7d361116c1d4e1fabd83e"
+      "bytes": 4088,
+      "sha256": "84d5d3f5dde004c5ac1869646f232b1073a580b13e30ee354cd93ac6697c384d"
     },
     "analogs/kospi.json": {
-      "bytes": 3879,
-      "sha256": "99c975b0f74bef57c9ce4d2e986c00d3936f63d3fd24f4b3a14fef27486b174e"
+      "bytes": 3948,
+      "sha256": "6af171905434f3d8df5ea30e0b92e3f6846313140b1afd35179e264140f25846"
     },
     "analogs/nasdaq100.json": {
-      "bytes": 3865,
-      "sha256": "551a3fa85c5329871291f7a1c0cb36208434de52ed613ff320c3e3d478cf1fc6"
+      "bytes": 3934,
+      "sha256": "c2e4c74122f781efd02b0e57b3cac4d3a4cc5bbf49b779025b8a515dfde7e1c5"
     },
     "analogs/nikkei225.json": {
-      "bytes": 3890,
-      "sha256": "fa7382bad6b48747d0657523bc2fe6e82290906b4409cb83b806ec1b4f72b6d1"
+      "bytes": 3959,
+      "sha256": "806bd8afe1804aa97252fada1d641de94a6c138d5d938d6b7ea1eac25541eefc"
     },
     "analogs/sp500.json": {
-      "bytes": 3862,
-      "sha256": "2903aba16371f80aae875701060f4471f49a5c61338afc4e7aa1cfc221a5c278"
+      "bytes": 3931,
+      "sha256": "e0e58f2d088f91a25b07961ba8c625491cc8817c82ff7e7540873d919a0fc25b"
     },
     "analogs/wti.json": {
-      "bytes": 4298,
-      "sha256": "1a047d6a7f8667774f3ddd90dd92dd8d6fde8cf65dc4fe9162b071c3516569a9"
+      "bytes": 4367,
+      "sha256": "7cd4022c22feb680d81b84742604b7f7d31ab08f4f392a9b05d54350fcd38986"
     },
     "latest/all-assets.json": {
-      "bytes": 13705,
-      "sha256": "2cd4466895615e3682dfbbc5dfe1db64a20a383dd85b5b64c625de52fe9ce7d2"
+      "bytes": 13827,
+      "sha256": "ec5c91c27beca4d2afed73139e2814acfad2b2003540c5b0af001df20799cea6"
     },
     "latest/btc.json": {
-      "bytes": 21165,
-      "sha256": "3a27f8104f9a8e373c6564b2b0d6b131366041050a82113e484fa7ecc9d80466"
+      "bytes": 21208,
+      "sha256": "50a93e0e5aee04318fd7c7c0de69cb7550c6d4049864a20682a18986facfebe7"
     },
     "latest/csi300.json": {
-      "bytes": 22654,
-      "sha256": "8e6cd1795749200256ddd7ffab3deaebe572e3738ff368b79a611e3dc86d8db8"
+      "bytes": 22720,
+      "sha256": "17bd372633bf542ec9040421348ce2208d0be0095380b60831e5aa8d3ed6e657"
     },
     "latest/gold.json": {
-      "bytes": 20170,
-      "sha256": "95933802e0ce7d916bcd1d97fecb5eef2e0663fad3136ee659d8b48ad87aa027"
+      "bytes": 20234,
+      "sha256": "cc1a945f7eaaf8c9dae40ed3113020a31a25546759de4f1cc6f1fa397a1e73d2"
     },
     "latest/kospi.json": {
-      "bytes": 19441,
-      "sha256": "3b1fbc16d7e832d3170625651bf7a2cb4cba92eaaa5a597217c1eb1b3bfc1d30"
+      "bytes": 19505,
+      "sha256": "f9e1e7f93d1d024994d710cf76b7fab306e94591f869c5c48c81f98d7721baae"
     },
     "latest/nasdaq100.json": {
-      "bytes": 20007,
-      "sha256": "8b7b4ab7f55c5ded52908b45012a6d268c9333804f27b6feca132f5d29a19ce5"
+      "bytes": 20073,
+      "sha256": "498d882eaacac28a7861a76fcab1e40da3f5dffff5da07bdb1939193ce0ca2a1"
     },
     "latest/nikkei225.json": {
-      "bytes": 19445,
-      "sha256": "94391c1a92b4bc5725f6fe51fff73884827aff861d859ccd1be7f37bc1126d31"
+      "bytes": 19511,
+      "sha256": "2c40cf4592eeedd3c958d247c81a04c21e2422cb47cbf27817ea3916586ec67d"
     },
     "latest/sp500.json": {
-      "bytes": 19903,
-      "sha256": "14f621e118eb12e85845e0261e9bdb4fdcd0f7fd2b3a15c034dc0114ae7ab3aa"
+      "bytes": 19969,
+      "sha256": "4024c41eda9cd07a06c715fd3eb4d39ec1d412686a149f8bb8ad3f9977640811"
     },
     "latest/wti.json": {
-      "bytes": 22773,
-      "sha256": "d729bba6adca696285fc04e711b332cc9fdd5a2bb7cdfce274ebf1b298fc03c1"
+      "bytes": 22836,
+      "sha256": "63c12b8b17a1796a4df68ab7f688626cded307d33c29e4d7f23590382cf44f33"
     }
   },
-  "generated_at": "2026-11-29T15:21:28.681997+08:00",
+  "generated_at": "2026-11-30T08:48:44.903560+08:00",
+  "mirror_generated_at": "2026-11-30T08:53:04.289729+08:00",
   "schema_version": "1.0",
-  "source_api": "market-data.expensesnap.online",
-  "source_as_of": "2026-11-28"
+  "source_api": "https://market-data.expensesnap.online",
+  "source_as_of": "2026-11-29",
+  "source_generated_at": "2026-11-30T08:48:44.903560+08:00",
+  "source_snapshot_id": "gsc-20261130T004857697029Z-v1.1.9"
 }
