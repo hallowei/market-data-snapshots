@@ -2,7 +2,6 @@
   "acceleration": {
     "evidence": [
       "ma20_slope_20d_is_negative",
-      "ma60_slope_60d_is_positive",
       "already_off_the_high_not_at_an_accelerating_top"
     ],
     "missing_evidence": [
@@ -12,7 +11,7 @@
     "status": "none",
     "thresholds_are_empirical_conventions": true
   },
-  "as_of": "2026-11-29T00:00:00+00:00",
+  "as_of": "2026-11-30T00:00:00+00:00",
   "asset_id": "btc",
   "asset_specific": {
     "etf_net_flow": {
@@ -26,20 +25,20 @@
       "value": null
     },
     "funding_rate": {
-      "as_of": "2026-11-30T00:48:00+00:00",
+      "as_of": "2026-12-01T00:48:01+00:00",
       "provider": "binance_usdm_futures",
       "source_symbol": "BTCUSDT",
       "status": "ok",
       "units": "fraction_per_funding_interval",
-      "value": 6.671e-05
+      "value": 9.749e-05
     },
     "futures_basis": {
-      "as_of": "2026-11-30T00:48:00+00:00",
+      "as_of": "2026-12-01T00:48:01+00:00",
       "provider": "binance_usdm_futures",
       "source_symbol": "BTCUSDT",
       "status": "ok",
       "units": "mark_minus_index_fraction",
-      "value": -0.0004992121958931062
+      "value": -0.0002740515820709444
     },
     "liquidation_volume": {
       "reason": "requires_exchange_or_onchain_api_not_available_in_p0",
@@ -48,12 +47,12 @@
     },
     "note": "Computed entries are price-derived proxies (is_proxy=true). Reserved entries are unavailable in P0 and are not estimated from price.",
     "open_interest": {
-      "as_of": "2026-11-30T00:47:56.733000+00:00",
+      "as_of": "2026-12-01T00:47:57.357000+00:00",
       "provider": "binance_usdm_futures",
       "source_symbol": "BTCUSDT",
       "status": "ok",
       "units": "BTC_contract_quantity",
-      "value": 99670.002
+      "value": 105484.625
     },
     "stablecoin_supply_change": {
       "reason": "requires_exchange_or_onchain_api_not_available_in_p0",
@@ -115,13 +114,13 @@
       "value": null
     },
     "dxy": {
-      "as_of": "2026-11-29",
-      "change_20d": 0.0216235079414826,
-      "change_60d": 0.05134343619298454,
+      "as_of": "2026-11-30",
+      "change_20d": 0.02496073160713408,
+      "change_60d": 0.05477774263632429,
       "is_proxy": true,
       "sample_count": 551,
       "status": "ok",
-      "value": 104.08300018310547
+      "value": 104.4229965209961
     },
     "is_proxy": true,
     "semis_relative_strength_smh_qqq": {
@@ -130,18 +129,18 @@
       "value": null
     },
     "vix": {
-      "as_of": "2026-11-27",
-      "change_20d": 0.22605558045323204,
-      "change_60d": 0.6386785893679816,
+      "as_of": "2026-11-30",
+      "change_20d": 0.03829784778022938,
+      "change_60d": 0.43529403991581983,
       "is_proxy": true,
-      "sample_count": 551,
+      "sample_count": 552,
       "status": "ok",
-      "value": 23.809999465942383
+      "value": 21.959999084472656
     }
   },
   "currency": "USDT",
   "data_quality": {
-    "fetched_at": "2026-11-30T00:48:18.645718+00:00",
+    "fetched_at": "2026-12-01T00:48:23.842200+00:00",
     "is_proxy": false,
     "missed_sessions": 0,
     "missing_fields": [],
@@ -188,7 +187,7 @@
     "note": "P0 does not assert decline causation. Price-derived items appear under market_pricing_evidence; verified_evidence stays empty until fundamental data is wired in.",
     "valuation_kill": {
       "market_pricing_evidence": [
-        "price_is_-51.9%_below_peak"
+        "price_is_-52.2%_below_peak"
       ],
       "missing_confirmation": [
         "point_in_time_valuation_multiples_unavailable"
@@ -199,11 +198,11 @@
     }
   },
   "drawdown": {
-    "days_since_peak": 419.0,
-    "drawdown": -0.51858076,
-    "drawdown_duration_days": 419.0,
-    "drawdown_speed_20d": -0.12317961,
-    "drawdown_speed_5d": 0.00145213,
+    "days_since_peak": 420.0,
+    "drawdown": -0.52179161,
+    "drawdown_duration_days": 420.0,
+    "drawdown_speed_20d": -0.1137772,
+    "drawdown_speed_5d": -0.00678052,
     "max_drawdown_1y": -0.51158886,
     "max_drawdown_3y": -0.52971766,
     "rolling_high": 124658.54
@@ -229,22 +228,22 @@
     "scope": "asset_specific_enrichment",
     "status": "partial"
   },
-  "generated_at": "2026-11-30T08:48:44.903560+08:00",
+  "generated_at": "2026-12-01T08:48:56.936926+08:00",
   "historical_analogs": {
-    "distance_score": 1.3801,
+    "distance_score": 1.3456,
     "excluded_recent_sessions": 20,
     "horizons": {
       "forward_120d": {
-        "median_additional_drawdown": -0.2718187339266893,
-        "median_return": 0.0594417948899475,
+        "median_additional_drawdown": -0.2704990050905504,
+        "median_return": 0.043955878418574734,
         "positive_rate": 0.55,
         "sample_count": 20,
         "worst_additional_drawdown": -0.5359790262519866,
         "worst_return": -0.3475039110088536
       },
       "forward_20d": {
-        "median_additional_drawdown": -0.07924761068356578,
-        "median_return": 0.02674863745123479,
+        "median_additional_drawdown": -0.0875725629561298,
+        "median_return": 0.04887861344658373,
         "positive_rate": 0.6,
         "sample_count": 20,
         "worst_additional_drawdown": -0.403453786417048,
@@ -252,11 +251,11 @@
       },
       "forward_60d": {
         "median_additional_drawdown": -0.17619914831431005,
-        "median_return": 0.08299807613966526,
-        "positive_rate": 0.55,
+        "median_return": 0.10892839576298974,
+        "positive_rate": 0.6,
         "sample_count": 20,
         "worst_additional_drawdown": -0.403453786417048,
-        "worst_return": -0.2341063803667338
+        "worst_return": -0.2018783621483521
       }
     },
     "min_separation_days": 20,
@@ -265,84 +264,84 @@
     "sample_count": 20,
     "similar_dates": [
       {
-        "date": "2022-01-27",
-        "distance_score": 0.7153
+        "date": "2022-02-02",
+        "distance_score": 0.7379
       },
       {
-        "date": "2026-03-01",
-        "distance_score": 0.8277
+        "date": "2026-06-30",
+        "distance_score": 0.7638
       },
       {
-        "date": "2026-07-01",
-        "distance_score": 0.8334
+        "date": "2022-01-11",
+        "distance_score": 0.7844
       },
       {
-        "date": "2022-01-03",
-        "distance_score": 1.0007
-      },
-      {
-        "date": "2025-11-25",
-        "distance_score": 1.0602
-      },
-      {
-        "date": "2019-12-25",
-        "distance_score": 1.0803
+        "date": "2026-02-27",
+        "distance_score": 0.8184
       },
       {
         "date": "2022-05-29",
-        "distance_score": 1.0997
+        "distance_score": 1.058
+      },
+      {
+        "date": "2019-12-25",
+        "distance_score": 1.1301
+      },
+      {
+        "date": "2025-11-25",
+        "distance_score": 1.1521
       },
       {
         "date": "2019-10-22",
-        "distance_score": 1.142
+        "distance_score": 1.1563
       },
       {
-        "date": "2023-09-05",
-        "distance_score": 1.2461
+        "date": "2023-09-11",
+        "distance_score": 1.1813
       },
       {
-        "date": "2025-12-19",
-        "distance_score": 1.2981
+        "date": "2021-12-19",
+        "distance_score": 1.2677
       },
       {
-        "date": "2019-10-02",
-        "distance_score": 1.5369
+        "date": "2025-12-17",
+        "distance_score": 1.3288
       },
       {
         "date": "2021-07-22",
-        "distance_score": 1.5743
+        "distance_score": 1.6141
+      },
+      {
+        "date": "2019-10-02",
+        "distance_score": 1.628
       },
       {
         "date": "2022-10-02",
-        "distance_score": 1.6793
+        "distance_score": 1.7122
       },
       {
-        "date": "2018-06-20",
-        "distance_score": 1.6973
+        "date": "2018-06-21",
+        "distance_score": 1.7156
       },
       {
-        "date": "2023-06-10",
-        "distance_score": 1.7039
+        "date": "2022-07-11",
+        "distance_score": 1.7353
       },
       {
-        "date": "2021-12-14",
-        "distance_score": 1.7052
+        "date": "2023-06-15",
+        "distance_score": 1.7409
       },
       {
-        "date": "2021-07-01",
-        "distance_score": 1.8128
+        "date": "2025-04-07",
+        "distance_score": 1.7501
       },
       {
-        "date": "2022-07-17",
-        "distance_score": 1.8426
+        "date": "2021-07-02",
+        "distance_score": 1.8102
       },
       {
-        "date": "2025-03-22",
-        "distance_score": 1.8448
-      },
-      {
-        "date": "2016-09-01",
-        "distance_score": 1.9017
+        "date": "2023-08-22",
+        "distance_score": 1.827
       }
     ],
     "state_fields": [
@@ -365,238 +364,238 @@
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.7361,
+        "percentile": 0.3381,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.7798,
+        "percentile": 0.369,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.756,
+        "percentile": 0.3439,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.7433,
+        "percentile": 0.3254,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.7303,
-        "sample_count": 4452
+        "percentile": 0.3425,
+        "sample_count": 4453
       },
-      "value": 0.0
+      "value": -0.013980777733173855
     },
     "distance_ma200_atr": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.2357,
+        "percentile": 0.2313,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.4603,
+        "percentile": 0.4405,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.3228,
+        "percentile": 0.3161,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.196,
+        "percentile": 0.1913,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.2327,
-        "sample_count": 4258
+        "percentile": 0.2299,
+        "sample_count": 4259
       },
-      "value": -3.7057164653411068
+      "value": -3.794952240299179
     },
     "distance_ma20_atr": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.1762,
+        "percentile": 0.1929,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.254,
+        "percentile": 0.2738,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.1997,
+        "percentile": 0.2222,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.169,
+        "percentile": 0.1889,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.1769,
-        "sample_count": 4438
+        "percentile": 0.1933,
+        "sample_count": 4439
       },
-      "value": -1.1699292752200368
+      "value": -1.0706257592720518
     },
     "distance_ma60_atr": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.0294,
+        "percentile": 0.0298,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.127,
+        "percentile": 0.131,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.0516,
+        "percentile": 0.0529,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.0341,
+        "percentile": 0.0349,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.0346,
-        "sample_count": 4398
+        "percentile": 0.0355,
+        "sample_count": 4399
       },
-      "value": -4.837383079814515
+      "value": -4.825820252018765
     },
     "drawdown": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.2603,
+        "percentile": 0.2548,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.0317,
+        "percentile": 0.0198,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.0106,
+        "percentile": 0.0066,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.1063,
+        "percentile": 0.1032,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.2757,
-        "sample_count": 4457
+        "percentile": 0.2705,
+        "sample_count": 4458
       },
-      "value": -0.5185807566814115
+      "value": -0.521791607698919
     },
     "realized_vol_20d": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.4286,
+        "percentile": 0.423,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.8254,
+        "percentile": 0.8135,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.6944,
+        "percentile": 0.6852,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.6294,
+        "percentile": 0.623,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.3809,
-        "sample_count": 4437
+        "percentile": 0.3767,
+        "sample_count": 4438
       },
-      "value": 0.3802188555355011
+      "value": 0.37878251712637256
     },
     "regression_60d_r2": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.9095,
+        "percentile": 0.9302,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.9762,
+        "percentile": 0.9841,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.9352,
+        "percentile": 0.9458,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.9103,
+        "percentile": 0.9341,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.8977,
-        "sample_count": 4398
+        "percentile": 0.9154,
+        "sample_count": 4399
       },
-      "value": 0.8545387155157121
+      "value": 0.8641991233368599
     },
     "regression_60d_slope": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.0619,
+        "percentile": 0.0611,
         "sample_count": 2520
       },
       "1y": {
@@ -620,91 +619,91 @@
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.0666,
-        "sample_count": 4398
+        "percentile": 0.0655,
+        "sample_count": 4399
       },
-      "value": -0.006675196514763373
+      "value": -0.006826801040100603
     },
     "return_20d": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.0476,
+        "percentile": 0.0536,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.0516,
+        "percentile": 0.0833,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.0423,
+        "percentile": 0.0542,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.0254,
+        "percentile": 0.0325,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.0543,
-        "sample_count": 4437
+        "percentile": 0.0622,
+        "sample_count": 4438
       },
-      "value": -0.2037377463581891
+      "value": -0.1921958977213688
     },
     "return_60d": {
       "10y": {
         "insufficient_history": false,
         "min_samples_required": 1500,
-        "percentile": 0.0706,
+        "percentile": 0.0583,
         "sample_count": 2520
       },
       "1y": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.0317,
+        "percentile": 0.0119,
         "sample_count": 252
       },
       "3y": {
         "insufficient_history": false,
         "min_samples_required": 500,
-        "percentile": 0.0159,
+        "percentile": 0.0053,
         "sample_count": 756
       },
       "5y": {
         "insufficient_history": false,
         "min_samples_required": 800,
-        "percentile": 0.0095,
+        "percentile": 0.0032,
         "sample_count": 1260
       },
       "all": {
         "insufficient_history": false,
         "min_samples_required": 200,
-        "percentile": 0.0744,
-        "sample_count": 4397
+        "percentile": 0.0659,
+        "sample_count": 4398
       },
-      "value": -0.28234350111690965
+      "value": -0.29768231757639163
     }
   },
-  "last_session": "2026-11-29",
+  "last_session": "2026-11-30",
   "market_closed": false,
   "market_status": "open",
   "momentum": {
-    "return_120d": -0.04473825,
-    "return_1d": 0.01077386,
-    "return_20d": -0.20373775,
-    "return_250d": -0.14943604,
-    "return_5d": 0.00302547,
-    "return_60d": -0.2823435
+    "return_120d": -0.06225012,
+    "return_1d": -0.00666955,
+    "return_20d": -0.1921959,
+    "return_250d": -0.16434455,
+    "return_5d": -0.01398078,
+    "return_60d": -0.29768232
   },
   "name": "比特币",
-  "next_expected_session": "2026-11-30",
+  "next_expected_session": "2026-12-01",
   "panic": {
     "missing_confirmation": [
       "credit_spread_proxy_unavailable",
@@ -714,41 +713,42 @@
     "score": 26,
     "thresholds_are_empirical_conventions": true,
     "verified_evidence": [
-      "drawdown_-51.9%",
+      "drawdown_-52.2%",
       "drawdown_deepened_rapidly_over_20_sessions"
     ]
   },
   "price": {
-    "close": 60013.02,
-    "return_120d": -0.04473825,
-    "return_1d": 0.01077386,
-    "return_20d": -0.20373775,
-    "return_250d": -0.14943604,
-    "return_5d": 0.00302547,
-    "return_60d": -0.2823435
+    "close": 59612.76,
+    "return_120d": -0.06225012,
+    "return_1d": -0.00666955,
+    "return_20d": -0.1921959,
+    "return_250d": -0.16434455,
+    "return_5d": -0.01398078,
+    "return_60d": -0.29768232
   },
   "schema_version": "1.0",
-  "snapshot_id": "gsc-20261130T004857697029Z-v1.1.9",
-  "source_api": "market-data.expensesnap.online",
-  "source_as_of": "2026-11-29",
+  "snapshot_id": "gsc-20261201T004912575073Z-v1.1.9",
+  "source_api": "https://market-data.expensesnap.online",
+  "source_as_of": "2026-11-30",
+  "source_generated_at": "2026-12-01T08:48:56.936926+08:00",
   "timezone": "UTC",
   "trade_proxy": "IBIT",
   "trend": {
-    "ma20": 63692.8705,
-    "ma200": 71668.8379,
-    "ma200_slope_60d": 0.00517731,
-    "ma20_slope_20d": -0.19080862,
-    "ma60": 75228.3385,
-    "ma60_slope_20d": -0.07247397,
-    "price_vs_ma200_pct": -0.16263439,
-    "price_vs_ma20_pct": -0.05777492,
-    "price_vs_ma60_pct": -0.20225514
+    "ma20": 62983.7055,
+    "ma200": 71561.45175,
+    "ma200_slope_60d": 0.00282273,
+    "ma20_slope_20d": -0.19454967,
+    "ma60": 74807.217,
+    "ma60_slope_20d": -0.07701569,
+    "price_vs_ma200_pct": -0.16697106,
+    "price_vs_ma20_pct": -0.05352091,
+    "price_vs_ma60_pct": -0.20311485
   },
   "trend_strength": {
-    "regression_120d_r2": 0.00305267,
-    "regression_120d_slope": -0.00018381,
-    "regression_60d_r2": 0.85453872,
-    "regression_60d_slope": -0.0066752
+    "regression_120d_r2": 0.01057325,
+    "regression_120d_slope": -0.00034473,
+    "regression_60d_r2": 0.86419912,
+    "regression_60d_slope": -0.0068268
   },
   "upside_quality": {
     "confidence": 0.75,
@@ -756,6 +756,7 @@
       "return_20d_is_materially_negative",
       "return_60d_is_not_positive",
       "ma20_slope_is_not_positive",
+      "ma60_slope_is_not_positive",
       "drawdown_exceeds_10_percent"
     ],
     "missing_confirmation": [
@@ -765,17 +766,16 @@
     "status": "distribution_candidate",
     "thresholds_are_empirical_conventions": true,
     "verified_evidence": [
-      "ma60_slope_is_positive",
       "trend_regression_is_orderly"
     ]
   },
   "volatility": {
-    "atr20": 3145.3615,
-    "realized_vol_120d": 0.3416037,
-    "realized_vol_20d": 0.38021886,
-    "realized_vol_60d": 0.31961771
+    "atr20": 3148.575,
+    "realized_vol_120d": 0.3412574,
+    "realized_vol_20d": 0.37878252,
+    "realized_vol_60d": 0.31676975
   },
   "volume": {
-    "volume": 18292.15978
+    "volume": 22762.08299
   }
 }
